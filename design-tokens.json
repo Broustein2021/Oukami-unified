@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "project": "YAKO Africa Assurances Vie",
+    "brand": "AssuRStable × YAKO",
+    "version": "1.0.0",
+    "generated": "2026-04-07"
+  },
+  "colors": {
+    "brand": {
+      "primary": {
+        "forest-green": "#076834",
+        "forest-green-light": "#098a43",
+        "forest-green-dark": "#054d26"
+      },
+      "secondary": {
+        "akan-gold": "#F7A400",
+        "akan-gold-light": "#FFBD33",
+        "akan-gold-dark": "#E09500"
+      },
+      "neutral": {
+        "earth-beige": "#FDF8F2",
+        "earth-beige-dark": "#F5EBD9"
+      }
+    },
+    "semantic": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "ui": {
+      "background": "#FFFFFF",
+      "foreground": "#1A1A1A",
+      "border": "rgba(0, 0, 0, 0.1)",
+      "muted": "#F3F3F5",
+      "muted-foreground": "#717182"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "title": {
+        "family": "Sora, sans-serif",
+        "weights": {
+          "regular": 400,
+          "semibold": 600,
+          "bold": 700,
+          "extrabold": 800
+        }
+      },
+      "body": {
+        "family": "Plus Jakarta Sans, sans-serif",
+        "weights": {
+          "light": 300,
+          "regular": 400,
+          "medium": 500,
+          "semibold": 600,
+          "bold": 700
+        }
+      }
+    },
+    "sizes": {
+      "desktop": {
+        "h1": "clamp(2.5rem, 5vw, 3.5rem)",
+        "h2": "clamp(2rem, 4vw, 2.5rem)",
+        "h3": "clamp(1.5rem, 3vw, 2rem)",
+        "h4": "1.25rem",
+        "body": "1rem",
+        "small": "0.875rem",
+        "tiny": "0.75rem"
+      },
+      "mobile": {
+        "h1": "clamp(1.5rem, 4vw, 2rem)",
+        "h2": "clamp(1.25rem, 3vw, 1.75rem)",
+        "h3": "clamp(1.125rem, 2.5vw, 1.5rem)",
+        "h4": "1rem",
+        "body": "1rem",
+        "small": "0.875rem",
+        "tiny": "0.75rem"
+      }
+    },
+    "lineHeights": {
+      "tight": 1.2,
+      "normal": 1.5,
+      "relaxed": 1.75
+    }
+  },
+  "spacing": {
+    "scale": {
+      "0": "0",
+      "1": "0.25rem",
+      "2": "0.5rem",
+      "3": "0.75rem",
+      "4": "1rem",
+      "5": "1.25rem",
+      "6": "1.5rem",
+      "8": "2rem",
+      "10": "2.5rem",
+      "12": "3rem",
+      "16": "4rem",
+      "20": "5rem",
+      "24": "6rem"
+    },
+    "component": {
+      "button-padding-x": "2rem",
+      "button-padding-y": "0.75rem",
+      "input-padding-x": "1rem",
+      "input-padding-y": "0.75rem",
+      "card-padding": "1.5rem",
+      "section-padding": "2rem"
+    }
+  },
+  "borderRadius": {
+    "none": "0",
+    "sm": "0.375rem",
+    "md": "0.5rem",
+    "lg": "0.75rem",
+    "xl": "1rem",
+    "2xl": "1.5rem",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+    "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1)",
+    "xl": "0 20px 25px -5px rgba(0, 0, 0, 0.1)",
+    "2xl": "0 25px 50px -12px rgba(0, 0, 0, 0.25)"
+  },
+  "breakpoints": {
+    "mobile": "320px",
+    "tablet": "768px",
+    "desktop": "1024px",
+    "wide": "1440px"
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "background": "#076834",
+        "color": "#FFFFFF",
+        "hover-background": "#054d26",
+        "min-height": "44px",
+        "border-radius": "0.75rem"
+      },
+      "secondary": {
+        "background": "#F7A400",
+        "color": "#FFFFFF",
+        "hover-background": "#E09500",
+        "min-height": "44px",
+        "border-radius": "0.75rem"
+      },
+      "outline": {
+        "background": "transparent",
+        "color": "#076834",
+        "border": "2px solid #076834",
+        "hover-background": "#076834",
+        "hover-color": "#FFFFFF",
+        "min-height": "44px",
+        "border-radius": "0.75rem"
+      }
+    },
+    "input": {
+      "background": "#FFFFFF",
+      "border": "1px solid rgba(0, 0, 0, 0.1)",
+      "border-focus": "1px solid #076834",
+      "border-radius": "0.75rem",
+      "min-height": "44px",
+      "padding": "0.75rem 1rem"
+    },
+    "card": {
+      "background": "#FFFFFF",
+      "border": "1px solid rgba(0, 0, 0, 0.1)",
+      "border-radius": "1.5rem",
+      "padding": "1.5rem",
+      "shadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1)"
+    },
+    "badge": {
+      "border-radius": "9999px",
+      "padding": "0.25rem 0.75rem",
+      "font-size": "0.75rem",
+      "font-weight": 600
+    },
+    "header": {
+      "height": {
+        "mobile": "clamp(160px, 30vh, 200px)",
+        "desktop": "clamp(200px, 30vh, 250px)"
+      },
+      "background": "linear-gradient(to bottom right, #076834, #054d26)"
+    }
+  },
+  "phases": {
+    "demande": {
+      "icon": "📝",
+      "color": "#076834"
+    },
+    "qualification": {
+      "icon": "🔍",
+      "color": "#076834"
+    },
+    "proposition": {
+      "icon": "💰",
+      "color": "#F7A400"
+    },
+    "validation": {
+      "icon": "✅",
+      "color": "#076834"
+    },
+    "souscription": {
+      "icon": "💳",
+      "color": "#F7A400"
+    }
+  },
+  "status": {
+    "draft": {
+      "label": "Brouillon",
+      "color": "#6B7280",
+      "background": "#F3F4F6"
+    },
+    "pending_payment": {
+      "label": "En attente paiement",
+      "color": "#F59E0B",
+      "background": "#FEF3C7"
+    },
+    "payment_confirmed": {
+      "label": "Paiement confirmé",
+      "color": "#3B82F6",
+      "background": "#DBEAFE"
+    },
+    "finalized": {
+      "label": "Finalisé",
+      "color": "#10B981",
+      "background": "#D1FAE5"
+    },
+    "failed": {
+      "label": "Échoué",
+      "color": "#EF4444",
+      "background": "#FEE2E2"
+    },
+    "cancelled": {
+      "label": "Annulé",
+      "color": "#6B7280",
+      "background": "#F3F4F6"
+    },
+    "conflict": {
+      "label": "Conflit",
+      "color": "#F97316",
+      "background": "#FFEDD5"
+    }
+  },
+  "paymentMethods": {
+    "wave": {
+      "name": "Wave",
+      "color": "#00A0E3",
+      "icon": "💳"
+    },
+    "orange": {
+      "name": "Orange Money",
+      "color": "#FF7900",
+      "icon": "🟠"
+    },
+    "mtn": {
+      "name": "MTN Mobile Money",
+      "color": "#FFCC00",
+      "icon": "🟡"
+    },
+    "moov": {
+      "name": "Moov Money",
+      "color": "#0066CC",
+      "icon": "🔵"
+    },
+    "bank": {
+      "name": "Virement bancaire",
+      "color": "#076834",
+      "icon": "🏦"
+    }
+  },
+  "accessibility": {
+    "minTouchTarget": "44px",
+    "contrastRatios": {
+      "text-on-white": "4.5:1",
+      "text-on-primary": "4.5:1",
+      "large-text": "3:1"
+    },
+    "focusRing": {
+      "color": "#076834",
+      "width": "2px",
+      "offset": "2px"
+    }
+  }
+}
