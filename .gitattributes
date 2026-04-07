@@ -1,0 +1,14 @@
+# Normalisation générale
+* text=auto
+
+# Forcer LF pour fichiers texte courants
+*.md text eol=lf
+*.json text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.jsx text eol=lf
+*.tsx text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
